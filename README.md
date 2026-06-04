@@ -119,9 +119,8 @@ A cybersecurity-focused academic project implementing **DES-based image encrypti
 ## Connect With Me
 
 - 📧 **Email:** aqibmushtaq2024@gmail.com  
-- 💼 **LinkedIn:** [LinkedIn Profile](YOUR_LINKEDIN_LINK)  
+- 💼 **LinkedIn:** [LinkedIn Profile]([https://www.linkedin.com/in/aqib-mushtaq8/)  
 - 🌍 **GitHub:** [Aqib-Mushtaq-Khan](https://github.com/Aqib-Mushtaq-Khan)  
-- 🧾 **Portfolio / Website:** [Visit Here](YOUR_PORTFOLIO_OR_WEBSITE)
 
 ---
 
