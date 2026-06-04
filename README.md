@@ -1,11 +1,20 @@
 <h1 align="center">Hi 👋, I'm Aqib Mushtaq</h1>
+<h3 align="center">Research Engineer • Wireless Networks • LoRaWAN • Satellite Communications • AI for Telecom Systems</h3>
 
 <p align="center">
-  <strong>Research Engineer | Wireless Networks | LoRaWAN | Satellite Communications | AI for Telecom Systems</strong>
+  <em>Designing intelligent, simulation-driven solutions for next-generation communication systems.</em>
 </p>
 
 <p align="center">
-  <em>Exploring the intersection of communication systems, intelligent optimization, and next-generation networking.</em>
+  <a href="mailto:aqibmushtaq2024@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-informational?style=for-the-badge&logo=gmail" />
+  </a>
+  <a href="YOUR_LINKEDIN_LINK">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/Aqib-Mushtaq-Khan">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 <p align="center">
@@ -13,85 +22,109 @@
   <img src="https://img.shields.io/badge/LoRaWAN-Optimization-success" />
   <img src="https://img.shields.io/badge/Satellite%20Networks-Simulation-informational" />
   <img src="https://img.shields.io/badge/AI-Telecom%20Systems-orange" />
-  <img src="https://img.shields.io/badge/Open%20to-PhD%20%26%20R%26D-important" />
+  <img src="https://img.shields.io/badge/Open%20to-PhD%20%26%20R%26D-critical" />
 </p>
 
 ---
 
 ## About Me
 
-I am a **Computer Science and Networking Engineer** with a strong focus on **wireless communications**, **telecom systems**, **network optimization**, and **AI-powered decision frameworks**.
+I am a **Computer Science and Networking Engineer** with a strong passion for **wireless communications**, **telecom systems**, **network optimization**, and **AI-driven decision frameworks**.
 
-I recently completed my **Master’s in Multimedia Networking, Coding, Security, and Deep Learning** at **Université Paris-Saclay / Institut Polytechnique de Paris**. During my research internship at **IRIMAS Laboratory, France**, I worked on **LoRaWAN Adaptive Data Rate (ADR) optimization**, **wireless simulation environments**, and **performance-aware communication system design**.
+I recently completed my **Master’s in Multimedia Networking, Coding, Security, and Deep Learning** at **Université Paris-Saclay / Institut Polytechnique de Paris**. During my research internship at **IRIMAS Laboratory, France**, I worked on **LoRaWAN Adaptive Data Rate (ADR) optimization**, **wireless network simulation**, and **performance analysis for intelligent communication systems**.
 
-My goal is to build intelligent, scalable, and research-driven solutions for the future of connectivity.
-
----
-
-## Research & Technical Interests
-
-- 📡 LoRaWAN and LPWAN Optimization  
-- 🛰️ LEO Satellite Network Simulation  
-- 🤖 AI/ML for Telecom Supervision  
-- 📶 Adaptive Data Rate (ADR) Algorithms  
-- 📊 Network Simulation and Performance Evaluation  
-- 🧠 Intelligent Control and Optimization for Communication Systems  
+My work sits at the intersection of **research, simulation, and practical system design**, with the goal of building smarter and more efficient communication networks.
 
 ---
 
-## Highlighted Work
+## What I’m Working On
+
+- 📡 **LoRaWAN / LPWAN Optimization**
+- 🛰️ **LEO Satellite and Telecom Network Simulation**
+- 🤖 **AI/ML for Telecom Supervision and Anomaly Detection**
+- 📶 **Adaptive Data Rate (ADR) Algorithms**
+- 📊 **Wireless Performance Analysis and Network Evaluation**
+- 🧠 **Optimization and Intelligent Decision Systems for Communication Networks**
+
+---
+
+## About Me in Quick Points
+
+- 🔭 I’m currently working on **LoRaWAN optimization, wireless network simulation, and telecom research projects**
+- 🌱 I’m currently learning **advanced network intelligence, telecom AI workflows, and scalable optimization approaches**
+- 👯 I’m looking to collaborate on **wireless networking, telecom AI, satellite communications, and simulation-based research**
+- 💬 Ask me about **LoRaWAN, NS-3, wireless systems, telecom networks, performance evaluation, and optimization**
+- ⚡ Fun fact: I enjoy turning **research ideas into practical technical solutions** through code, simulation, and experimentation
+
+---
+
+## Featured Projects
 
 ### 🚀 LoRaWAN MP-ADR Optimization
-Multi-Armed Bandit based ADR optimization for LoRaWAN with a focus on **energy efficiency**, **reliability**, and **latency-aware adaptation**.  
-**Tools:** `Python` `NS-3` `LoRaWAN` `Optimization`
+A research-focused project on **Multi-Armed Bandit based Adaptive Data Rate optimization** for LoRaWAN, targeting improvements in **energy efficiency**, **reliability**, and **latency** through intelligent transmission parameter selection.  
+**Tech Stack:** `Python` `NS-3` `LoRaWAN` `Optimization` `Wireless Networks`
 
 ### 📘 JWOC 2025 LoRaWAN Research
-Research-oriented implementation and experimentation for LoRaWAN performance enhancement and intelligent data rate adaptation.  
-**Tools:** `Simulation` `Networking` `Performance Analysis`
+A research implementation and performance evaluation project related to **LoRaWAN data rate adaptation**, prepared in the context of **JWOC 2025**.  
+**Tech Stack:** `Research` `Simulation` `Networking` `Performance Evaluation`
 
 ### 📱 5G D2D IAB Multi-Hop Simulation
-Simulation study of **5G D2D** and **IAB multi-hop architectures** for efficient next-generation mobile communication.  
-**Tools:** `Jupyter Notebook` `5G` `Simulation`
+A simulation project exploring **5G Device-to-Device (D2D)** and **Integrated Access and Backhaul (IAB)** multi-hop communication scenarios for modern wireless environments.  
+**Tech Stack:** `Jupyter Notebook` `5G` `D2D` `Simulation`
 
 ### 🛰️ LEO Satellite Network Simulation
-Exploration of **LEO satellite communication networks**, topology behavior, and system-level telecom analysis.  
-**Tools:** `Shell` `Satellite Systems` `Network Modeling`
+A project focused on **Low-Earth Orbit satellite communication systems**, telecom network behavior, and simulation-based analysis of future communication architectures.  
+**Tech Stack:** `Shell` `Satellite Networks` `Telecom Systems`
+
+### 🔐 DES Image Encryption & Practical Attack Analysis
+A cybersecurity-focused academic project implementing **DES-based image encryption and decryption**, alongside practical attack analysis and evaluation.  
+**Tech Stack:** `Python` `Cryptography` `Security` `Image Processing`
 
 ---
 
-## Technical Skills
+## Technical Toolbox
 
-**Languages**  
-`Python` `C` `C++` `Java` `SQL`
+### Languages
+`Python` `C` `C++` `Java` `SQL` `JavaScript`
 
-**Domains**  
-`Wireless Networks` `Telecommunications` `LoRaWAN` `Satellite Communications` `Network Optimization`
+### Domains
+`Wireless Networks` `Telecommunications` `LoRaWAN` `Satellite Communications` `Network Optimization` `AI for Telecom`
 
-**Tools**  
-`NS-3` `MATLAB` `Linux` `Git` `GitHub` `Jupyter`
+### Tools & Platforms
+`NS-3` `MATLAB` `Linux` `Git` `GitHub` `Jupyter Notebook`
 
-**Additional Areas**  
-`Machine Learning` `Data Analysis` `Simulation` `Research Writing`
+### Other Skills
+`Machine Learning` `Data Analysis` `Simulation` `Research Writing` `Performance Evaluation` `Problem Solving`
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aqib-Mushtaq-Khan&show_icons=true&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aqib-Mushtaq-Khan&layout=compact&hide_border=true" height="170" />
+</p>
 
 ---
 
 ## Current Focus
 
-- Building **research-grade repositories**
-- Strengthening **AI for telecom network intelligence**
-- Publishing and expanding **networking-focused technical work**
-- Pursuing **PhD and R&D opportunities** in networking, wireless systems, and AI
+- Building **research-grade repositories** with better structure and documentation
+- Expanding work in **LoRaWAN, wireless optimization, and satellite networking**
+- Strengthening **AI for telecom network intelligence and anomaly detection**
+- Preparing for **PhD and R&D opportunities** in networking, telecommunications, and AI
 
 ---
 
-## Let's Connect
+## Connect With Me
 
-- 📫 **Email:** aqibmushtaq2024@gmail.com
-- 💼 **LinkedIn:** [Add your LinkedIn link]
-- 🌐 **GitHub:** [github.com/Aqib-Mushtaq-Khan](https://github.com/Aqib-Mushtaq-Khan)
+- 📧 **Email:** aqibmushtaq2024@gmail.com  
+- 💼 **LinkedIn:** [LinkedIn Profile](YOUR_LINKEDIN_LINK)  
+- 🌍 **GitHub:** [Aqib-Mushtaq-Khan](https://github.com/Aqib-Mushtaq-Khan)  
+- 🧾 **Portfolio / Website:** [Visit Here](YOUR_PORTFOLIO_OR_WEBSITE)
 
 ---
 
 <p align="center">
-  <i>Passionate about solving real-world telecom and networking problems through research, simulation, and intelligent system design.</i>
+  <i>Open to research collaborations, PhD opportunities, and impactful R&D work in wireless networks, telecom systems, and AI.</i>
 </p>
