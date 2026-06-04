@@ -9,8 +9,8 @@
   <a href="mailto:aqibmushtaq2024@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-informational?style=for-the-badge&logo=gmail" />
   </a>
-  <a href="YOUR_LINKEDIN_LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  <a href="(https://www.linkedin.com/in/aqib-mushtaq8">
+    <img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://www.linkedin.com/in/aqib-mushtaq8]" />
   </a>
   <a href="https://github.com/Aqib-Mushtaq-Khan">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
@@ -33,7 +33,7 @@ I am a **Computer Science and Networking Engineer** with a strong passion for **
 
 I recently completed my **Master’s in Multimedia Networking, Coding, Security, and Deep Learning** at **Université Paris-Saclay / Institut Polytechnique de Paris**. During my research internship at **IRIMAS Laboratory, France**, I worked on **LoRaWAN Adaptive Data Rate (ADR) optimization**, **wireless network simulation**, and **performance analysis for intelligent communication systems**.
 
-My work sits at the intersection of **research, simulation, and practical system design**, with the goal of building smarter and more efficient communication networks.
+My work sits at the intersection of **research, simulation, and practical system design**, intending to build smarter and more efficient communication networks.
 
 ---
 
